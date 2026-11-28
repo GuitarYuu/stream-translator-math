@@ -1,0 +1,69 @@
+So what is the general homology theory? So general homology theory is the assignment of functors.
+
+from a category of CW complexes to a category of graded abelian groups. In this assignment, you need...
+d'une catégorie de complexes CW vers une catégorie de groupes abéliens gradués. Dans ce devoir, vous devez...
+
+So you need to satisfy a series of anxious, for example, the homotopy anxious.
+
+suspension axioms, Addictivity actions, and exactness axioms. For the first three actions,
+
+These three actions will also hold in our assignment, like for example, homotopy axioms hold this is because
+
+the MU-star, the general homology MU-star on X satisfy the homotopy axioms.
+
+and these suspension axioms and AFI actions also satisfy.
+
+However, the problem happens in the first condition about the exactness.
+
+So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+那么精确性的含义是什么？精确性指的是如果你有一个余纤维序列，X 映射到 Y 映射到 Z，
+
+in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+
+and tensor products over MU-star. The problem is that this sequence might not be exact.
+
+So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+
+from MU-star module.
+
+through the category of the billion groups from M-module to M-tensors,
+
+Mu star, R star. And the exactness of this function is just a means like
+
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+
+If R star, if a flat module over MU star, over MU star.
+
+Then it is exact, then the homology theory, we constructed, the assignment, the assignment would construct.
+
+N supported me by the Luna system of Mad envirures, and the celestial process. Names Prabang炆, Vj Alon, Fortichar, Sturk, Derbal, Idea E 1700, Names Prabang Mi program Names Prabang Tiny Names Prabang Names Prabang Names Prabang
+N me apoyó mediante el sistema Luna de Mad envirures, y el proceso celestial. Nombres Prabang炆, Vj Alon, Fortichar, Sturk, Derbal, Idea E 1700, Nombres Prabang Mi programa Nombres Prabang Tiny Nombres Prabang Nombres Prabang Nombres Prabang
+
+This is because MU-star, home to be groups of MU,
+这是因为星大（MU-star）是MU各群体的所在地，
+
+This is a polynomial ring with c-coefficient and infinite generators.
+这是一个带有c系数和无限生成元的多元多项式环。
+
+and actually the flat module over this polynomial ring is pretty real.
+и на самом деле плоский модуль над этим кольцом полиномов вполне реален.
+
+The flat modules of MU-star are pretty rare.
+
+So this is a two-restricted condition.
+所以这是一个双限制条件。
+
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+
+This is true. This is because the Amu star algebra, the Amu star x,
+这是正确的。这是因为Amu星代数，Amu星x，
+
+So the general homology of the W complex X is not just a mu star module.
+Так общая гомология комплекса W по X не просто модуль над mu star.
+
+This is enjoys a rich structure.
+
+it is actually a co-module over MU-star MU, so we record
+

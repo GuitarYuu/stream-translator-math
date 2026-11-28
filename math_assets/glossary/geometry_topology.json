@@ -1,0 +1,1103 @@
+{
+ "domain": "geometry & topology / algebraic topology",
+ "core": [
+  [
+   "model category",
+   "模型范畴"
+  ],
+  [
+   "weak equivalence",
+   "弱等价"
+  ],
+  [
+   "fibration",
+   "纤维化"
+  ],
+  [
+   "cofibration",
+   "余纤维化"
+  ],
+  [
+   "fibrant",
+   "纤维性"
+  ],
+  [
+   "cofibrant",
+   "余纤维性"
+  ],
+  [
+   "Quillen adjunction",
+   "Quillen 伴随"
+  ],
+  [
+   "Quillen equivalence",
+   "Quillen 等价"
+  ],
+  [
+   "homotopy category",
+   "同伦范畴"
+  ],
+  [
+   "spectrum",
+   "谱"
+  ],
+  [
+   "stable homotopy",
+   "稳定同伦"
+  ],
+  [
+   "simplicial set",
+   "单纯集"
+  ],
+  [
+   "simplicial",
+   "单纯"
+  ],
+  [
+   "localization",
+   "局部化"
+  ],
+  [
+   "derived functor",
+   "导出函子"
+  ],
+  [
+   "smash product",
+   "压积"
+  ],
+  [
+   "suspension",
+   "悬挂"
+  ],
+  [
+   "reduced suspension",
+   "约化悬挂"
+  ],
+  [
+   "loop space",
+   "环路空间"
+  ],
+  [
+   "CW complex",
+   "CW 复形"
+  ],
+  [
+   "symmetric spectra",
+   "对称谱"
+  ],
+  [
+   "orthogonal spectra",
+   "正交谱"
+  ],
+  [
+   "diagram spectra",
+   "图谱"
+  ],
+  [
+   "symmetric spectrum",
+   "对称谱"
+  ],
+  [
+   "orthogonal spectrum",
+   "正交谱"
+  ],
+  [
+   "sequential spectrum",
+   "序列谱"
+  ],
+  [
+   "spectrum object",
+   "谱对象"
+  ],
+  [
+   "stable model category",
+   "稳定模型范畴"
+  ],
+  [
+   "ring spectrum",
+   "环谱"
+  ],
+  [
+   "module spectrum",
+   "模谱"
+  ],
+  [
+   "THH",
+   "THH"
+  ],
+  [
+   "TAQ",
+   "TAQ"
+  ],
+  [
+   "algebraic K-theory",
+   "代数 K 理论"
+  ],
+  [
+   "classifying space",
+   "分类空间"
+  ],
+  [
+   "E-infinity ring spectrum",
+   "E∞ 环谱"
+  ],
+  [
+   "A-infinity ring spectrum",
+   "A∞ 环谱"
+  ]
+ ],
+ "terms": [
+  [
+   "orientation",
+   "定向"
+  ],
+  [
+   "spherical group ring",
+   "球面群环"
+  ],
+  [
+   "unit spectrum",
+   "单位谱"
+  ],
+  [
+   "spectral scheme",
+   "谱概形"
+  ],
+  [
+   "spectral algebraic geometry",
+   "谱代数几何"
+  ],
+  [
+   "Johnson-Wilson",
+   "Johnson–Wilson"
+  ],
+  [
+   "formal group law",
+   "形式群律"
+  ],
+  [
+   "chromatic localization",
+   "色层局部化"
+  ],
+  [
+   "t-structure",
+   "t-结构"
+  ],
+  [
+   "Morava K-theory",
+   "Morava K 理论"
+  ],
+  [
+   "chromatic",
+   "色层的"
+  ],
+  [
+   "p-local",
+   "p 局部的"
+  ],
+  [
+   "finite spectra",
+   "有限谱"
+  ],
+  [
+   "smashing localization",
+   "粉碎局部化"
+  ],
+  [
+   "telescope conjecture",
+   "望远镜猜想"
+  ],
+  [
+   "idempotent functor",
+   "幂等函子"
+  ],
+  [
+   "Bousfield class",
+   "Bousfield 类"
+  ],
+  [
+   "acyclic",
+   "平凡的"
+  ],
+  [
+   "orthogonal subcategory",
+   "正交子范畴"
+  ],
+  [
+   "reflective",
+   "反射的"
+  ],
+  [
+   "localization functor",
+   "局部化函子"
+  ],
+  [
+   "local equivalence",
+   "局部等价"
+  ],
+  [
+   "local object",
+   "局部对象"
+  ],
+  [
+   "Thom isomorphism",
+   "Thom 同构"
+  ],
+  [
+   "generalized Thom spectrum",
+   "广义 Thom 谱"
+  ],
+  [
+   "invertible",
+   "可逆的"
+  ],
+  [
+   "invertible module",
+   "可逆模"
+  ],
+  [
+   "Azumaya algebra",
+   "Azumaya 代数"
+  ],
+  [
+   "Brauer group",
+   "Brauer 群"
+  ],
+  [
+   "Picard",
+   "Picard"
+  ],
+  [
+   "Picard spectrum",
+   "Picard 谱"
+  ],
+  [
+   "Picard group",
+   "Picard 群"
+  ],
+  [
+   "category of finitely generated projective modules",
+   "有限生成投射模范畴"
+  ],
+  [
+   "Waldhausen",
+   "Waldhausen"
+  ],
+  [
+   "S-construction",
+   "S 构造"
+  ],
+  [
+   "Q-construction",
+   "Q 构造"
+  ],
+  [
+   "plus construction",
+   "Plus 构造"
+  ],
+  [
+   "idempotent",
+   "幂等元"
+  ],
+  [
+   "perfect module",
+   "完美模"
+  ],
+  [
+   "exact category",
+   "正合范畴"
+  ],
+  [
+   "Grothendieck group",
+   "Grothendieck 群"
+  ],
+  [
+   "relative smash product",
+   "相对压积"
+  ],
+  [
+   "relative tensor product",
+   "相对张量积"
+  ],
+  [
+   "free loop space",
+   "自由环路空间"
+  ],
+  [
+   "André-Quillen",
+   "André–Quillen"
+  ],
+  [
+   "topological Hochschild homology",
+   "拓扑 Hochschild 同调"
+  ],
+  [
+   "semisimplicial",
+   "半单纯"
+  ],
+  [
+   "unital",
+   "带单位的"
+  ],
+  [
+   "simplicial module",
+   "单纯模"
+  ],
+  [
+   "simplicial abelian group",
+   "单纯交换群"
+  ],
+  [
+   "normalized chain complex",
+   "归一化链复形"
+  ],
+  [
+   "Dold-Kan",
+   "Dold–Kan"
+  ],
+  [
+   "symmetric sequence",
+   "对称序列"
+  ],
+  [
+   "colored operad",
+   "着色 operad"
+  ],
+  [
+   "endomorphism operad",
+   "自同态 operad"
+  ],
+  [
+   "free operad",
+   "自由 operad"
+  ],
+  [
+   "algebra over",
+   "上的代数"
+  ],
+  [
+   "algebra over an operad",
+   "运算范畴代数"
+  ],
+  [
+   "little cubes",
+   "小方块"
+  ],
+  [
+   "little disks",
+   "小圆盘"
+  ],
+  [
+   "resolution",
+   "分解"
+  ],
+  [
+   "augmentation",
+   "增广"
+  ],
+  [
+   "augmented",
+   "增广的"
+  ],
+  [
+   "two-sided bar",
+   "双侧 bar"
+  ],
+  [
+   "bar construction",
+   "bar 构造"
+  ],
+  [
+   "Morita equivalence",
+   "Morita 等价"
+  ],
+  [
+   "Morita theory",
+   "Morita 理论"
+  ],
+  [
+   "relative cell complex",
+   "相对胞腔复形"
+  ],
+  [
+   "forgetful functor",
+   "遗忘函子"
+  ],
+  [
+   "semi-free",
+   "半自由"
+  ],
+  [
+   "cell module",
+   "胞腔模"
+  ],
+  [
+   "ring object",
+   "环对象"
+  ],
+  [
+   "adjunction unit",
+   "伴随幺"
+  ],
+  [
+   "reflection",
+   "反射"
+  ],
+  [
+   "pointed category",
+   "带基点范畴"
+  ],
+  [
+   "exact functor",
+   "正合函子"
+  ],
+  [
+   "reduced",
+   "既约的"
+  ],
+  [
+   "reduced functor",
+   "既约函子"
+  ],
+  [
+   "accessible",
+   "可达的"
+  ],
+  [
+   "presentable",
+   "可表现的"
+  ],
+  [
+   "presentable category",
+   "可表现范畴"
+  ],
+  [
+   "generating acyclic",
+   "生成平凡"
+  ],
+  [
+   "generating cofibration",
+   "生成余纤维化"
+  ],
+  [
+   "category of modules",
+   "模范畴"
+  ],
+  [
+   "monoid axiom",
+   "幺半群公理"
+  ],
+  [
+   "pushout product",
+   "推出积"
+  ],
+  [
+   "Barratt-Priddy-Quillen",
+   "Barratt–Priddy–Quillen"
+  ],
+  [
+   "free simplicial",
+   "自由单纯"
+  ],
+  [
+   "very special",
+   "非常特殊的"
+  ],
+  [
+   "stably equivalent",
+   "稳定等价的"
+  ],
+  [
+   "group completion",
+   "群完备化"
+  ],
+  [
+   "Segal condition",
+   "Segal 条件"
+  ],
+  [
+   "enriched over",
+   "富化于"
+  ],
+  [
+   "simplicial model category",
+   "单纯模型范畴"
+  ],
+  [
+   "module object",
+   "模对象"
+  ],
+  [
+   "monoid object",
+   "幺半群对象"
+  ],
+  [
+   "stabilization",
+   "稳定化"
+  ],
+  [
+   "linear functor",
+   "线性函子"
+  ],
+  [
+   "analytic functor",
+   "解析函子"
+  ],
+  [
+   "Gamma-space",
+   "Γ 空间"
+  ],
+  [
+   "Day convolution",
+   "Day 卷积"
+  ],
+  [
+   "Goodwillie calculus",
+   "Goodwillie 微积分"
+  ],
+  [
+   "excisive",
+   "切除的"
+  ],
+  [
+   "excisive functor",
+   "切除函子"
+  ],
+  [
+   "diagram spectrum",
+   "图谱"
+  ],
+  [
+   "cofibrantly generated",
+   "余纤维生成的"
+  ],
+  [
+   "lifting property",
+   "提升性质"
+  ],
+  [
+   "weak factorization system",
+   "弱分解系统"
+  ],
+  [
+   "small object argument",
+   "小对象论证"
+  ],
+  [
+   "path object",
+   "路径对象"
+  ],
+  [
+   "cylinder object",
+   "柱对象"
+  ],
+  [
+   "Kan fibration",
+   "Kan 纤维化"
+  ],
+  [
+   "Kan complex",
+   "Kan 复形"
+  ],
+  [
+   "category",
+   "范畴"
+  ],
+  [
+   "functor",
+   "函子"
+  ],
+  [
+   "natural transformation",
+   "自然变换"
+  ],
+  [
+   "natural isomorphism",
+   "自然同构"
+  ],
+  [
+   "equivalence of categories",
+   "范畴等价"
+  ],
+  [
+   "fully faithful",
+   "全忠实的"
+  ],
+  [
+   "essentially surjective",
+   "本质满的"
+  ],
+  [
+   "adjunction",
+   "伴随"
+  ],
+  [
+   "adjoint",
+   "伴随的"
+  ],
+  [
+   "left adjoint",
+   "左伴随"
+  ],
+  [
+   "right adjoint",
+   "右伴随"
+  ],
+  [
+   "unit",
+   "幺"
+  ],
+  [
+   "counit",
+   "余幺"
+  ],
+  [
+   "monad",
+   "单子"
+  ],
+  [
+   "comonad",
+   "余单子"
+  ],
+  [
+   "monoidal category",
+   "张量范畴"
+  ],
+  [
+   "symmetric monoidal",
+   "对称张量"
+  ],
+  [
+   "closed monoidal",
+   "闭张量"
+  ],
+  [
+   "enriched category",
+   "富范畴"
+  ],
+  [
+   "2-category",
+   "二范畴"
+  ],
+  [
+   "limit",
+   "极限"
+  ],
+  [
+   "colimit",
+   "余极限"
+  ],
+  [
+   "inverse limit",
+   "反向极限"
+  ],
+  [
+   "direct limit",
+   "正向极限"
+  ],
+  [
+   "pullback",
+   "拉回"
+  ],
+  [
+   "pushout",
+   "推出"
+  ],
+  [
+   "coproduct",
+   "余乘积"
+  ],
+  [
+   "equalizer",
+   "等化子"
+  ],
+  [
+   "coequalizer",
+   "余等化子"
+  ],
+  [
+   "initial object",
+   "始对象"
+  ],
+  [
+   "terminal object",
+   "终对象"
+  ],
+  [
+   "zero object",
+   "零对象"
+  ],
+  [
+   "abelian category",
+   "阿贝尔范畴"
+  ],
+  [
+   "additive category",
+   "加性范畴"
+  ],
+  [
+   "triangulated category",
+   "三角范畴"
+  ],
+  [
+   "derived category",
+   "导出范畴"
+  ],
+  [
+   "homotopy colimit",
+   "同伦余极限"
+  ],
+  [
+   "homotopy limit",
+   "同伦极限"
+  ],
+  [
+   "homotopy pullback",
+   "同伦拉回"
+  ],
+  [
+   "homotopy pushout",
+   "同伦推出"
+  ],
+  [
+   "homotopy equivalence",
+   "同伦等价"
+  ],
+  [
+   "homotopy group",
+   "同伦群"
+  ],
+  [
+   "homology",
+   "同调"
+  ],
+  [
+   "cohomology",
+   "上同调"
+  ],
+  [
+   "chain complex",
+   "链复形"
+  ],
+  [
+   "cochain complex",
+   "上链复形"
+  ],
+  [
+   "injective resolution",
+   "内射分解"
+  ],
+  [
+   "projective resolution",
+   "投射分解"
+  ],
+  [
+   "cellular",
+   "胞腔的"
+  ],
+  [
+   "cell complex",
+   "胞腔复形"
+  ],
+  [
+   "CW approximation",
+   "CW 逼近"
+  ],
+  [
+   "topological space",
+   "拓扑空间"
+  ],
+  [
+   "compactly generated",
+   "紧生成的"
+  ],
+  [
+   "weak Hausdorff",
+   "弱 Hausdorff"
+  ],
+  [
+   "pointed space",
+   "带基点空间"
+  ],
+  [
+   "basepoint",
+   "基点"
+  ],
+  [
+   "suspension spectrum",
+   "悬挂谱"
+  ],
+  [
+   "Omega-spectrum",
+   "Ω-谱"
+  ],
+  [
+   "sphere spectrum",
+   "球谱"
+  ],
+  [
+   "Eilenberg-Mac Lane spectrum",
+   "Eilenberg–Mac Lane 谱"
+  ],
+  [
+   "stable homotopy group",
+   "稳定同伦群"
+  ],
+  [
+   "stable homotopy category",
+   "稳定同伦范畴"
+  ],
+  [
+   "generalized homology theory",
+   "广义同调论"
+  ],
+  [
+   "generalized cohomology theory",
+   "广义上同调论"
+  ],
+  [
+   "Brown representability",
+   "Brown 可表示性"
+  ],
+  [
+   "Serre spectral sequence",
+   "Serre 谱序列"
+  ],
+  [
+   "Adams spectral sequence",
+   "Adams 谱序列"
+  ],
+  [
+   "spectral sequence",
+   "谱序列"
+  ],
+  [
+   "fibration sequence",
+   "纤维化列"
+  ],
+  [
+   "cofibration sequence",
+   "余纤维化列"
+  ],
+  [
+   "Puppe sequence",
+   "Puppe 序列"
+  ],
+  [
+   "Whitehead theorem",
+   "Whitehead 定理"
+  ],
+  [
+   "Hurewicz theorem",
+   "Hurewicz 定理"
+  ],
+  [
+   "Serre fibration",
+   "Serre 纤维化"
+  ],
+  [
+   "Hurewicz fibration",
+   "Hurewicz 纤维化"
+  ],
+  [
+   "Freudenthal suspension theorem",
+   "Freudenthal 悬注定理"
+  ],
+  [
+   "geometric realization",
+   "几何实现"
+  ],
+  [
+   "singular complex",
+   "奇异复形"
+  ],
+  [
+   "nerve",
+   "神经"
+  ],
+  [
+   "anodyne",
+   "anodyne"
+  ],
+  [
+   "quasi-category",
+   "拟范畴"
+  ],
+  [
+   "infinity-category",
+   "∞-范畴"
+  ],
+  [
+   "left proper",
+   "左真"
+  ],
+  [
+   "right proper",
+   "右真"
+  ],
+  [
+   "retract",
+   "收缩核"
+  ],
+  [
+   "deformation retract",
+   "形变收缩"
+  ],
+  [
+   "monomorphism",
+   "单态射"
+  ],
+  [
+   "epimorphism",
+   "满态射"
+  ],
+  [
+   "isomorphism",
+   "同构"
+  ],
+  [
+   "mapping space",
+   "映射空间"
+  ],
+  [
+   "mapping cone",
+   "映射锥"
+  ],
+  [
+   "mapping cylinder",
+   "映射柱"
+  ],
+  [
+   "fundamental group",
+   "基本群"
+  ],
+  [
+   "covering space",
+   "覆盖空间"
+  ],
+  [
+   "total space",
+   "全空间"
+  ],
+  [
+   "base space",
+   "底空间"
+  ],
+  [
+   "principal bundle",
+   "主丛"
+  ],
+  [
+   "vector bundle",
+   "向量丛"
+  ],
+  [
+   "characteristic class",
+   "示性类"
+  ],
+  [
+   "Thom space",
+   "Thom 空间"
+  ],
+  [
+   "cobordism",
+   "配边"
+  ],
+  [
+   "K-theory",
+   "K 理论"
+  ],
+  [
+   "manifold",
+   "流形"
+  ],
+  [
+   "Poincare duality",
+   "Poincaré 对偶"
+  ],
+  [
+   "Spanier-Whitehead category",
+   "Spanier–Whitehead 范畴"
+  ],
+  [
+   "Bousfield localization",
+   "Bousfield 局部化"
+  ],
+  [
+   "model structure",
+   "模型结构"
+  ],
+  [
+   "projective model structure",
+   "投射模型结构"
+  ],
+  [
+   "injective model structure",
+   "内射模型结构"
+  ],
+  [
+   "Reedy model structure",
+   "Reedy 模型结构"
+  ],
+  [
+   "left derived functor",
+   "左导出函子"
+  ],
+  [
+   "right derived functor",
+   "右导出函子"
+  ],
+  [
+   "total left derived functor",
+   "全左导出函子"
+  ],
+  [
+   "Ken Brown's lemma",
+   "Ken Brown 引理"
+  ],
+  [
+   "left homotopy",
+   "左同伦"
+  ],
+  [
+   "right homotopy",
+   "右同伦"
+  ],
+  [
+   "chain homotopy",
+   "链同伦"
+  ],
+  [
+   "cogroup",
+   "余群"
+  ],
+  [
+   "comonoid",
+   "余幺半群"
+  ],
+  [
+   "monoid",
+   "幺半群"
+  ],
+  [
+   "groupoid",
+   "广群"
+  ],
+  [
+   "operad",
+   "operad"
+  ],
+  [
+   "A-infinity",
+   "A∞"
+  ],
+  [
+   "E-infinity",
+   "E∞"
+  ],
+  [
+   "homotopy",
+   "同伦"
+  ]
+ ]
+}

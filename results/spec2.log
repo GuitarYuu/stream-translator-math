@@ -1,0 +1,55 @@
+D:\stream-translator-math\stream_translator_gpt\main.py:253: SyntaxWarning: invalid escape sequence '\{'
+  'Stream format code, this parameter will be passed directly to yt-dlp. You can get the list of available format codes by \"yt-dlp \{url\} -F\"'
+[32m[INFO][0m Version: dev
+[32m[INFO][0m [数学特化] 已注入 chromatic 系列 ASR 热词提示词（1251 字符）
+[32m[INFO][0m Loading Faster-Whisper model: D:/math-lecture-interpreter/models/turbo
+[32m[INFO][0m Initialization complete, starting up...
+[32m[INFO][0m Opening local file: D:/math-lecture-interpreter/media/clip.wav
+[32m[INFO][0m [数学特化] 确定性误听修正层已启用（规则库 math_assets/known_confusions.json）
+So what is the general homology theory? So general homology theory is the assignment of functors.
+from a category of CW complexes to a category of graded abelian groups. In this assignment, you need...
+Henn, Kitchckså,健
+Suspension actions, Addictivity actions, and Exactness actions. For the first three actions,
+[32m[INFO][0m [数学纠错] suspension actions→suspension axioms, exactness actions→exactness axioms
+These three actions will also hold in our assignment, like for example, homotopy actions hold this is because
+[32m[INFO][0m [数学纠错] homotopy actions→homotopy axioms
+the MU-star, the general homology MU-star on X satisfy the homotopy actions.
+[32m[INFO][0m [数学纠错] homotopy actions→homotopy axioms
+and these suspension actions and AFI actions also satisfy.
+[32m[INFO][0m [数学纠错] suspension actions→suspension axioms
+However, the problem happens in the first condition about the exactness.
+So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+and tensor products over MU-star. The problem is that this sequence might not be exact.
+So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+from MU-star module.
+through the category of the billion groups from M-module to M-tensors,
+Mu star, R star. And the exactness of this function is just a means like
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+If R star, if a flat module over MU star, over MU star, over MU star.
+Then it is exact, then the homology theory, we constructed, the assignment, the assignment would construct.
+Constructor is a truly homo situación but it seems like but this condition is too restrictive.
+This is because MU-star, home to be groups of MU,
+This is a polynomial ring with c-coefficient and infinite generators.
+and actually the flat module over this polynomial ring is pretty real.
+The best modules of MU-star are pretty rare.
+[32m[INFO][0m [数学纠错] best module→flat module
+So this is a two-restricted condition.
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+This is true. This is because the Amu star algebra, the Amu star x,
+So the general homology of the W complex X is not just a mu star module.
+This is enjoys a rich structure.
+it is actually a co-module over MU-star MU, so we record
+Exception in thread Thread-5 (wrapper):
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\stream-translator-math\stream_translator_gpt\common.py", line 48, in wrapper
+    func(*args, **kwargs)
+  File "D:\stream-translator-math\stream_translator_gpt\math_layer.py", line 48, in loop
+    if task.transcript:
+       ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'transcript'
+[32m[INFO][0m All processing completed, program exits.

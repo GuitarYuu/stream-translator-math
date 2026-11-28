@@ -68,7 +68,7 @@ def sec2str(second: float):
 class ClientPool:
 
     @classmethod
-    def init(cls, openai_api_key, google_api_key, proxy=None, google_base_url=None):
+    def init(cls, openai_api_key, google_api_key, proxy=None, google_base_url=None, openai_base_url=None):
         cls._openai_clients = []
         cls._openai_index = 0
         if openai_api_key:
@@ -76,7 +76,9 @@ class ClientPool:
             import httpx
             for key in openai_api_key.split(','):
                 key = key.strip()
-                client = OpenAI(api_key=key, http_client=httpx.Client(proxy=proxy, verify=False))
+                # 兼容第三方 OpenAI 兼容端点（如 GLM/BigModel）：base_url 必须传入
+                client = OpenAI(api_key=key, base_url=openai_base_url,
+                                http_client=httpx.Client(proxy=proxy, verify=False))
                 cls._openai_clients.append(client)
 
         cls._google_clients = []

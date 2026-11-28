@@ -1,0 +1,79 @@
+So what is the general homology theory? So general homology theory is the assignment of functors.
+那么一般同伦理论是什么呢？一般同伦理论是函子的赋值。
+
+from a category of CW complexes to a category of graded abelian groups. In this assignment, you need...
+d'une catégorie de complexes CW vers une catégorie de groupes abéliens gradués. Dans ce devoir, vous devez...
+
+so you need to satisfy a series of actions. For example, the homotopy axioms
+您需要满足一系列操作。例如，同伦公理。
+
+suspension axioms, Addictivity actions, and exactness axioms. For the first three actions,
+公理的挂起、加法作用和精确性公理。对于前三个作用，
+
+These three actions will also hold in our assignment, like for example, homotopy axioms hold this is because
+
+the MU-star, the general homology MU-star on X satisfy the homotopy axioms.
+
+and these suspension axioms and AFI actions also satisfy.
+
+However, the problem happens in the first condition about the exactness.
+
+So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+
+in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+
+and tensor products over MU-star. The problem is that this sequence might not be exact.
+
+So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+
+from MU-star module.
+来自MU-star模块。
+
+through the category of the billion groups from M-module to M-tensors,
+through the category of the billion groups from M-module to M-tensors,
+
+Mu star, R star. And the exactness of this function is just a means like
+Mu star, R star. And the exactness of this function is just a means like
+
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+现在，这个函数就是精确性，就是精确的。我们就这样说，只是为了说，如果R，
+
+If R star, if a flat module over MU star, over MU star.
+如果R星，如果是一个平坦模MU星，在MU星上。
+
+Then it is exact, then the homology theory, we constructed, the assignment, the assignment would construct.
+Then it is exact, then the homology theory we constructed, the assignment would construct.
+
+Конstructor, is surely a homo-logic simple. But it seems like this condition is too restrictive. Its
+Constructor, is surely a homo-logic simple. But it seems like this condition is too restrictive. Its
+
+This is because MU-star, home to be groups of MU,
+这是因为MU星是MU群体的家园，
+
+This is a polynomial ring with c-coefficient and infinite generators.
+这是一个具有c系数和无限生成子的多项式环。
+
+and actually the flat module over this polynomial ring is pretty real.
+и на самом деле плоский модуль над этим кольцом полиномов довольно реален.
+
+The flat modules of MU-star are pretty rare.
+Плоские модули MU-star встречаются довольно редко.
+
+So this is a two-restricted condition.
+这是一个双限制条件。
+
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+Can we find a better way to describe flatness in different environments, not just with a mu-star emoji?
+
+This is true. This is because the Amu star algebra, the Amu star x,
+数学资源/翻译提示数学.txt：这是真的。这是因为阿姆星代数，阿姆星 x，
+
+So the general homology of the W complex X is not just a mu star module.
+Таким образом, общая гомология комплекса W X не просто модуль над mu star.
+
+This is enjoys a rich structure.
+This possesses a rich structure.
+
+it is actually a co-module over MU-star MU, so we record
+它实际上是MU星上的MU余模，所以我们记录
+

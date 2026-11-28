@@ -1,0 +1,1255 @@
+{
+  "domain": "mathematical logic / model theory / games and logic (Velickovic Nankai 2026)",
+  "core": [
+    [
+      "game",
+      "博弈"
+    ],
+    [
+      "strategy",
+      "策略"
+    ],
+    [
+      "winning strategy",
+      "获胜策略"
+    ],
+    [
+      "structure",
+      "结构"
+    ],
+    [
+      "model",
+      "模型"
+    ],
+    [
+      "ordinal",
+      "序数"
+    ],
+    [
+      "cardinal",
+      "基数"
+    ],
+    [
+      "first-order logic",
+      "一阶逻辑"
+    ],
+    [
+      "isomorphism",
+      "同构"
+    ],
+    [
+      "completeness theorem",
+      "完备性定理"
+    ],
+    [
+      "determinacy",
+      "决定性"
+    ],
+    [
+      "Ehrenfeucht-Fraisse",
+      "Ehrenfeucht–Fraïssé"
+    ],
+    [
+      "amenable",
+      "顺从的（amenable，勿译“可解”）"
+    ],
+    [
+      "amenability",
+      "顺从性"
+    ],
+    [
+      "solvable group",
+      "可解群"
+    ],
+    [
+      "non-amenable",
+      "非顺从的"
+    ]
+  ],
+  "terms": [
+    [
+      "games of perfect information",
+      "完全信息博弈"
+    ],
+    [
+      "perfect information",
+      "完全信息"
+    ],
+    [
+      "imperfect information",
+      "不完全信息"
+    ],
+    [
+      "infinite game",
+      "无穷博弈"
+    ],
+    [
+      "two-player game",
+      "二人博弈"
+    ],
+    [
+      "Gale-Stewart",
+      "Gale–Stewart"
+    ],
+    [
+      "Gale-Stewart theorem",
+      "Gale–Stewart 定理"
+    ],
+    [
+      "closed game",
+      "闭博弈"
+    ],
+    [
+      "open game",
+      "开博弈"
+    ],
+    [
+      "determined",
+      "可决定的"
+    ],
+    [
+      "undetermined",
+      "不可决定的"
+    ],
+    [
+      "payoff set",
+      "支付集"
+    ],
+    [
+      "payoff",
+      "支付"
+    ],
+    [
+      "position",
+      "局面"
+    ],
+    [
+      "copycat",
+      "复制（copycat）"
+    ],
+    [
+      "copycat strategy",
+      "复制策略"
+    ],
+    [
+      "Duplicator",
+      "Duplicator（复制方）"
+    ],
+    [
+      "Spoiler",
+      "Spoiler（破坏方）"
+    ],
+    [
+      "Eloise",
+      "Eloise"
+    ],
+    [
+      "Abelard",
+      "Abelard"
+    ],
+    [
+      "Ehrenfeucht",
+      "Ehrenfeucht"
+    ],
+    [
+      "Fraisse",
+      "Fraïssé"
+    ],
+    [
+      "EF-game",
+      "EF 博弈"
+    ],
+    [
+      "back-and-forth",
+      "往返"
+    ],
+    [
+      "back and forth",
+      "往返"
+    ],
+    [
+      "back-and-forth set",
+      "往返集"
+    ],
+    [
+      "back-and-forth property",
+      "往回性质"
+    ],
+    [
+      "partial isomorphism",
+      "部分同构"
+    ],
+    [
+      "partial isomorphisms",
+      "部分同构"
+    ],
+    [
+      "elementary equivalence",
+      "初等等价"
+    ],
+    [
+      "elementarily equivalent",
+      "初等等价的"
+    ],
+    [
+      "elementary substructure",
+      "初等子结构"
+    ],
+    [
+      "elementary submodel",
+      "初等子模型"
+    ],
+    [
+      "elementary embedding",
+      "初等嵌入"
+    ],
+    [
+      "elementary extension",
+      "初等扩张"
+    ],
+    [
+      "substructure",
+      "子结构"
+    ],
+    [
+      "quantifier rank",
+      "量词秩"
+    ],
+    [
+      "quantifier depth",
+      "量词深度"
+    ],
+    [
+      "evaluation game",
+      "赋值博弈"
+    ],
+    [
+      "semantic game",
+      "语义博弈"
+    ],
+    [
+      "model existence game",
+      "模型存在博弈"
+    ],
+    [
+      "Hintikka set",
+      "欣蒂卡集"
+    ],
+    [
+      "Hintikka",
+      "Hintikka"
+    ],
+    [
+      "Henkin constant",
+      "亨金常元"
+    ],
+    [
+      "Henkin constants",
+      "亨金常元"
+    ],
+    [
+      "Henkin",
+      "亨金"
+    ],
+    [
+      "witness",
+      "见证"
+    ],
+    [
+      "witnesses",
+      "见证"
+    ],
+    [
+      "canonical model",
+      "典范模型"
+    ],
+    [
+      "term model",
+      "项模型"
+    ],
+    [
+      "Lindenbaum",
+      "Lindenbaum"
+    ],
+    [
+      "maximally consistent",
+      "极大一致的"
+    ],
+    [
+      "consistent",
+      "一致的"
+    ],
+    [
+      "consistency",
+      "一致性"
+    ],
+    [
+      "inconsistent",
+      "不一致的"
+    ],
+    [
+      "complete theory",
+      "完备理论"
+    ],
+    [
+      "incomplete",
+      "不完备的"
+    ],
+    [
+      "soundness",
+      "可靠性"
+    ],
+    [
+      "soundness theorem",
+      "可靠性定理"
+    ],
+    [
+      "compactness theorem",
+      "紧致性定理"
+    ],
+    [
+      "compactness",
+      "紧致性"
+    ],
+    [
+      "interpolation theorem",
+      "插值定理"
+    ],
+    [
+      "interpolation",
+      "插值"
+    ],
+    [
+      "Craig interpolation",
+      "Craig 插值"
+    ],
+    [
+      "Beth definability",
+      "Beth 可定义性"
+    ],
+    [
+      "definable",
+      "可定义的"
+    ],
+    [
+      "definability",
+      "可定义性"
+    ],
+    [
+      "Lindstrom",
+      "Lindström"
+    ],
+    [
+      "Lindstrom theorem",
+      "Lindström 定理"
+    ],
+    [
+      "infinitary logic",
+      "无穷逻辑"
+    ],
+    [
+      "infinitary",
+      "无穷（逻辑的）"
+    ],
+    [
+      "finitary",
+      "有穷的"
+    ],
+    [
+      "countable fragment",
+      "可数片段"
+    ],
+    [
+      "fragment",
+      "片段"
+    ],
+    [
+      "Scott sentence",
+      "Scott 语句"
+    ],
+    [
+      "syntax",
+      "语法"
+    ],
+    [
+      "semantics",
+      "语义"
+    ],
+    [
+      "vocabulary",
+      "语言（词汇表）"
+    ],
+    [
+      "signature",
+      "符号集"
+    ],
+    [
+      "relation symbol",
+      "关系符号"
+    ],
+    [
+      "function symbol",
+      "函数符号"
+    ],
+    [
+      "constant symbol",
+      "常元符号"
+    ],
+    [
+      "constant",
+      "常元"
+    ],
+    [
+      "variable",
+      "变元"
+    ],
+    [
+      "free variable",
+      "自由变元"
+    ],
+    [
+      "bound variable",
+      "约束变元"
+    ],
+    [
+      "quantifier",
+      "量词"
+    ],
+    [
+      "existential quantifier",
+      "存在量词"
+    ],
+    [
+      "universal quantifier",
+      "全称量词"
+    ],
+    [
+      "assignment",
+      "赋值"
+    ],
+    [
+      "satisfiable",
+      "可满足的"
+    ],
+    [
+      "satisfaction",
+      "满足"
+    ],
+    [
+      "satisfies",
+      "满足"
+    ],
+    [
+      "truth",
+      "真值"
+    ],
+    [
+      "truth value",
+      "真值"
+    ],
+    [
+      "prenex normal form",
+      "前束范式"
+    ],
+    [
+      "subformula",
+      "子公式"
+    ],
+    [
+      "sentence",
+      "语句"
+    ],
+    [
+      "well-formed",
+      "合式的"
+    ],
+    [
+      "well-order",
+      "良序"
+    ],
+    [
+      "well-ordered",
+      "良序的"
+    ],
+    [
+      "well-ordering",
+      "良序"
+    ],
+    [
+      "well-ordering theorem",
+      "良序定理"
+    ],
+    [
+      "well-ordering principle",
+      "良序原理"
+    ],
+    [
+      "well-founded",
+      "良基的"
+    ],
+    [
+      "order type",
+      "序型"
+    ],
+    [
+      "initial ordinal",
+      "初始序数"
+    ],
+    [
+      "successor ordinal",
+      "后继序数"
+    ],
+    [
+      "limit ordinal",
+      "极限序数"
+    ],
+    [
+      "successor",
+      "后继"
+    ],
+    [
+      "transfinite induction",
+      "超限归纳"
+    ],
+    [
+      "transfinite recursion",
+      "超限递归"
+    ],
+    [
+      "cofinality",
+      "共尾性"
+    ],
+    [
+      "cardinality",
+      "基数"
+    ],
+    [
+      "countable",
+      "可数的"
+    ],
+    [
+      "uncountable",
+      "不可数的"
+    ],
+    [
+      "countably infinite",
+      "可数无穷"
+    ],
+    [
+      "denumerable",
+      "可数的"
+    ],
+    [
+      "equinumerous",
+      "等势的"
+    ],
+    [
+      "bijection",
+      "双射"
+    ],
+    [
+      "injection",
+      "单射"
+    ],
+    [
+      "surjection",
+      "满射"
+    ],
+    [
+      "one-to-one",
+      "一一对应"
+    ],
+    [
+      "axiom of choice",
+      "选择公理"
+    ],
+    [
+      "choice function",
+      "选择函数"
+    ],
+    [
+      "Zorn's lemma",
+      "Zorn 引理"
+    ],
+    [
+      "Zorn",
+      "Zorn"
+    ],
+    [
+      "Zermelo",
+      "Zermelo"
+    ],
+    [
+      "Zermelo-Fraenkel",
+      "Zermelo–Fraenkel"
+    ],
+    [
+      "ZFC",
+      "ZFC"
+    ],
+    [
+      "ZF",
+      "ZF"
+    ],
+    [
+      "Russell's paradox",
+      "罗素悖论"
+    ],
+    [
+      "Russell",
+      "罗素"
+    ],
+    [
+      "Dedekind",
+      "Dedekind"
+    ],
+    [
+      "Dedekind-finite",
+      "Dedekind 有限"
+    ],
+    [
+      "Hartogs",
+      "Hartogs"
+    ],
+    [
+      "trichotomy",
+      "三分律"
+    ],
+    [
+      "comparable",
+      "可比较的"
+    ],
+    [
+      "power set",
+      "幂集"
+    ],
+    [
+      "subset",
+      "子集"
+    ],
+    [
+      "proper subset",
+      "真子集"
+    ],
+    [
+      "union",
+      "并"
+    ],
+    [
+      "intersection",
+      "交"
+    ],
+    [
+      "continuum hypothesis",
+      "连续统假设"
+    ],
+    [
+      "continuum",
+      "连续统"
+    ],
+    [
+      "aleph",
+      "aleph（ℵ）"
+    ],
+    [
+      "aleph nought",
+      "ℵ₀"
+    ],
+    [
+      "aleph null",
+      "ℵ₀"
+    ],
+    [
+      "omega one",
+      "ω₁"
+    ],
+    [
+      "omega",
+      "ω"
+    ],
+    [
+      "Cantor-Bernstein",
+      "Cantor–Bernstein"
+    ],
+    [
+      "Schroeder-Bernstein",
+      "Schröder–Bernstein"
+    ],
+    [
+      "Cantor's theorem",
+      "Cantor 定理"
+    ],
+    [
+      "Cantor",
+      "Cantor"
+    ],
+    [
+      "von Neumann",
+      "von Neumann"
+    ],
+    [
+      "Godel",
+      "哥德尔"
+    ],
+    [
+      "girdle",
+      "哥德尔（Gödel 误听）"
+    ],
+    [
+      "Gödel",
+      "哥德尔"
+    ],
+    [
+      "Cohen",
+      "Cohen"
+    ],
+    [
+      "forcing",
+      "力迫法"
+    ],
+    [
+      "large cardinal",
+      "大基数"
+    ],
+    [
+      "measurable cardinal",
+      "可测基数"
+    ],
+    [
+      "Martin's axiom",
+      "Martin 公理"
+    ],
+    [
+      "filter",
+      "滤子"
+    ],
+    [
+      "ultrafilter",
+      "超滤子"
+    ],
+    [
+      "ideal",
+      "理想"
+    ],
+    [
+      "Boolean algebra",
+      "布尔代数"
+    ],
+    [
+      "tree",
+      "树"
+    ],
+    [
+      "branch",
+      "分支"
+    ],
+    [
+      "well-founded tree",
+      "良基树"
+    ],
+    [
+      "Baire space",
+      "Baire 空间"
+    ],
+    [
+      "Cantor space",
+      "Cantor 空间"
+    ],
+    [
+      "Polish space",
+      "波兰空间"
+    ],
+    [
+      "dense",
+      "稠密的"
+    ],
+    [
+      "perfect set",
+      "完备集"
+    ],
+    [
+      "Borel",
+      "Borel"
+    ],
+    [
+      "Lebesgue",
+      "Lebesgue"
+    ],
+    [
+      "modal logic",
+      "模态逻辑"
+    ],
+    [
+      "bisimulation",
+      "互模拟"
+    ],
+    [
+      "Kripke",
+      "Kripke"
+    ],
+    [
+      "transition system",
+      "转移系统"
+    ],
+    [
+      "fixed point",
+      "不动点"
+    ],
+    [
+      "recursively enumerable",
+      "递归可枚举的"
+    ],
+    [
+      "Turing",
+      "图灵"
+    ],
+    [
+      "finite model theory",
+      "有限模型论"
+    ],
+    [
+      "categoricity",
+      "范畴性"
+    ],
+    [
+      "omega-categorical",
+      "ω-范畴的"
+    ],
+    [
+      "Vaught",
+      "Vaught"
+    ],
+    [
+      "Tarski-Vaught test",
+      "Tarski–Vaught 判别法"
+    ],
+    [
+      "Tarski",
+      "Tarski"
+    ],
+    [
+      "Skolem function",
+      "斯科伦函数"
+    ],
+    [
+      "Skolem hull",
+      "斯科伦壳"
+    ],
+    [
+      "Skolem normal form",
+      "斯科伦范式"
+    ],
+    [
+      "Skolem",
+      "斯科伦"
+    ],
+    [
+      "Skolemization",
+      "斯科伦化"
+    ],
+    [
+      "Lowenheim",
+      "勒文海姆"
+    ],
+    [
+      "Loewenheim",
+      "勒文海姆"
+    ],
+    [
+      "downward Loewenheim-Skolem",
+      "向下勒文海姆–斯科伦"
+    ],
+    [
+      "upward Loewenheim-Skolem",
+      "向上勒文海姆–斯科伦"
+    ],
+    [
+      "isomorphism type",
+      "同构型"
+    ],
+    [
+      "isomorphic copy",
+      "同构副本"
+    ],
+    [
+      "homomorphism",
+      "同态"
+    ],
+    [
+      "automorphism",
+      "自同构"
+    ],
+    [
+      "embedding",
+      "嵌入"
+    ],
+    [
+      "extension",
+      "扩张"
+    ],
+    [
+      "expansion",
+      "扩充"
+    ],
+    [
+      "reduct",
+      "归约"
+    ],
+    [
+      "interpretation",
+      "解释"
+    ],
+    [
+      "satisfaction relation",
+      "满足关系"
+    ],
+    [
+      "domain",
+      "论域"
+    ],
+    [
+      "universe",
+      "论域"
+    ],
+    [
+      "cardinal arithmetic",
+      "基数算术"
+    ],
+    [
+      "ordinal arithmetic",
+      "序数算术"
+    ],
+    [
+      "Ramsey",
+      "Ramsey"
+    ],
+    [
+      "Ramsey theorem",
+      "Ramsey 定理"
+    ],
+    [
+      "Koenig",
+      "König"
+    ],
+    [
+      "Koenig's lemma",
+      "König 引理"
+    ],
+    [
+      "Konig's lemma",
+      "König 引理"
+    ],
+    [
+      "Redikulis",
+      "Velickovic"
+    ],
+    [
+      "Velickovic",
+      "Velickovic"
+    ],
+    [
+      "Yoko Mane",
+      "Väänänen"
+    ],
+    [
+      "Paris City",
+      "Paris Cité"
+    ],
+    [
+      "Nankai",
+      "南开"
+    ],
+    [
+      "amenable",
+      "顺从的（amenable）"
+    ],
+    [
+      "amenability",
+      "顺从性"
+    ],
+    [
+      "amenable group",
+      "顺从群"
+    ],
+    [
+      "non-amenable",
+      "非顺从的"
+    ],
+    [
+      "free group",
+      "自由群"
+    ],
+    [
+      "free group action",
+      "自由群作用"
+    ],
+    [
+      "Bernoulli shift",
+      "Bernoulli 移位"
+    ],
+    [
+      "shift action",
+      "移位作用"
+    ],
+    [
+      "group action",
+      "群作用"
+    ],
+    [
+      "orbit",
+      "轨道"
+    ],
+    [
+      "orbit equivalence relation",
+      "轨道等价关系"
+    ],
+    [
+      "invariant",
+      "不变的"
+    ],
+    [
+      "invariant measure",
+      "不变测度"
+    ],
+    [
+      "invariant set",
+      "不变集"
+    ],
+    [
+      "probability space",
+      "概率空间"
+    ],
+    [
+      "probability measure",
+      "概率测度"
+    ],
+    [
+      "standard probability space",
+      "标准概率空间"
+    ],
+    [
+      "measurable",
+      "可测的"
+    ],
+    [
+      "measurable set",
+      "可测集"
+    ],
+    [
+      "measure preserving",
+      "保测的"
+    ],
+    [
+      "measure preserving action",
+      "保测作用"
+    ],
+    [
+      "ergodic",
+      "遍历的"
+    ],
+    [
+      "ergodicity",
+      "遍历性"
+    ],
+    [
+      "ergodic theorem",
+      "遍历定理"
+    ],
+    [
+      "generator",
+      "生成元"
+    ],
+    [
+      "generators",
+      "生成元"
+    ],
+    [
+      "generated by",
+      "由……生成"
+    ],
+    [
+      "transversal",
+      "横截集"
+    ],
+    [
+      "complete section",
+      "完全截面"
+    ],
+    [
+      "atomless",
+      "无原子的"
+    ],
+    [
+      "non-atomic",
+      "非原子的"
+    ],
+    [
+      "atom",
+      "原子（测度论）"
+    ],
+    [
+      "Borel function",
+      "Borel 函数"
+    ],
+    [
+      "Borel map",
+      "Borel 映射"
+    ],
+    [
+      "standard Borel space",
+      "标准 Borel 空间"
+    ],
+    [
+      "Polish space",
+      "波兰空间"
+    ],
+    [
+      "Borel equivalence relation",
+      "Borel 等价关系"
+    ],
+    [
+      "countable equivalence relation",
+      "可数等价关系"
+    ],
+    [
+      "equivalence class",
+      "等价类"
+    ],
+    [
+      "equivalence classes",
+      "等价类"
+    ],
+    [
+      "subgroup",
+      "子群"
+    ],
+    [
+      "normal subgroup",
+      "正规子群"
+    ],
+    [
+      "coset",
+      "陪集"
+    ],
+    [
+      "cosets",
+      "陪集"
+    ],
+    [
+      "quotient",
+      "商"
+    ],
+    [
+      "faithful",
+      "忠实的"
+    ],
+    [
+      "Cantor-Bendixson",
+      "Cantor–Bendixson"
+    ],
+    [
+      "derivative",
+      "导集"
+    ],
+    [
+      "Baire category",
+      "Baire 纲"
+    ],
+    [
+      "meager",
+      "贫集"
+    ],
+    [
+      "comeager",
+      "余贫集"
+    ],
+    [
+      "nowhere dense",
+      "无处稠密"
+    ],
+    [
+      "dense G-delta",
+      "稠密 Gδ"
+    ],
+    [
+      "Schreier graph",
+      "Schreier 图"
+    ],
+    [
+      "Cayley graph",
+      "Cayley 图"
+    ],
+    [
+      "parity",
+      "奇偶性"
+    ],
+    [
+      "even",
+      "偶的"
+    ],
+    [
+      "odd",
+      "奇的"
+    ],
+    [
+      "bijection",
+      "双射"
+    ],
+    [
+      "bijection between",
+      "与……之间的双射"
+    ],
+    [
+      "almost everywhere",
+      "几乎处处"
+    ],
+    [
+      "modulo null sets",
+      "模零集"
+    ],
+    [
+      "Law of Large Numbers",
+      "大数定律"
+    ],
+    [
+      "strong law",
+      "强大数定律"
+    ],
+    [
+      "random variable",
+      "随机变量"
+    ],
+    [
+      "independent",
+      "独立的"
+    ],
+    [
+      "i.i.d.",
+      "独立同分布"
+    ],
+    [
+      "identically distributed",
+      "同分布的"
+    ],
+    [
+      "gap",
+      "间隙"
+    ],
+    [
+      "lattice",
+      "格点"
+    ],
+    [
+      "Z-squared",
+      "Z²"
+    ],
+    [
+      "tiling",
+      "铺砌"
+    ],
+    [
+      "checkerboard",
+      "棋盘格"
+    ]
+  ]
+}

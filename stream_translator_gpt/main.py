@@ -18,6 +18,7 @@ from .audio_getter import StreamAudioGetter, LocalFileAudioGetter, DeviceAudioGe
 from .audio_slicer import AudioSlicer
 from .audio_transcriber import OpenaiWhisper, FasterWhisper, SimulStreaming, RemoteOpenaiTranscriber, HFTranscriber
 from .llm_translator import GPTTranslator, GeminiTranslator
+from .math_layer import MathRuleCorrector, series_prompt
 from .result_exporter import ResultExporter
 from . import __version__
 
@@ -28,6 +29,7 @@ def main(url, openai_api_key, google_api_key, openai_base_url, google_base_url, 
          disable_dynamic_vad_threshold, model, language, use_faster_whisper, use_simul_streaming, use_hf_asr,
          use_openai_transcription_api, openai_transcription_model, transcription_filters, disable_transcription_context,
          transcription_initial_prompt, gpt_model, gemini_model, translation_prompt, translation_history_size,
+         math_no_rules, math_series,
          translation_timeout, use_json_result, retry_if_translation_fails, temperature, top_p, top_k, prompt_cache_key,
          reasoning_effort, verbosity, service_tier, debug_mode, processing_proxy, output_timestamps,
          hide_transcribe_result, output_file_path, cqhttp_url, cqhttp_token, discord_webhook_url, telegram_token,
@@ -35,7 +37,10 @@ def main(url, openai_api_key, google_api_key, openai_base_url, google_base_url, 
     if openai_base_url:
         os.environ['OPENAI_BASE_URL'] = openai_base_url
 
-    ClientPool.init(openai_api_key=openai_api_key,
+    if (not transcription_initial_prompt) and math_series and math_series != 'none':
+        transcription_initial_prompt = series_prompt(math_series)
+        print(f'{INFO}[数学特化] 已注入 {math_series} 系列 ASR 热词提示词（{len(transcription_initial_prompt)} 字符）')
+    ClientPool.init(openai_api_key=openai_api_key, openai_base_url=openai_base_url,
                     google_api_key=google_api_key,
                     proxy=processing_proxy,
                     google_base_url=google_base_url)
@@ -44,7 +49,7 @@ def main(url, openai_api_key, google_api_key, openai_base_url, google_base_url, 
     getter_to_slicer_queue = queue.SimpleQueue()
     slicer_to_transcriber_queue = queue.SimpleQueue()
     transcriber_to_translator_queue = queue.SimpleQueue()
-    translator_to_exporter_queue = queue.SimpleQueue() if translation_prompt else transcriber_to_translator_queue
+    translator_to_exporter_queue = queue.SimpleQueue() if translation_prompt else None  # 无翻译时在数学层之后接线
 
     # Init workers
     with ThreadPoolExecutor() as executor:
@@ -175,12 +180,24 @@ def main(url, openai_api_key, google_api_key, openai_base_url, google_base_url, 
         input_queue=slicer_to_transcriber_queue,
         output_queue=transcriber_to_translator_queue,
     )
+    downstream_queue = transcriber_to_translator_queue
+    if not math_no_rules:
+        math_to_next_queue = queue.SimpleQueue()
+        start_daemon_thread(
+            MathRuleCorrector().loop,
+            input_queue=transcriber_to_translator_queue,
+            output_queue=math_to_next_queue,
+        )
+        downstream_queue = math_to_next_queue
+        print(f'{INFO}[数学特化] 确定性误听修正层已启用（规则库 math_assets/known_confusions.json）')
     if translator:
         start_daemon_thread(
             translator.loop,
-            input_queue=transcriber_to_translator_queue,
+            input_queue=downstream_queue,
             output_queue=translator_to_exporter_queue,
         )
+    elif translator_to_exporter_queue is None:
+        translator_to_exporter_queue = downstream_queue
     exporter_thread = start_daemon_thread(
         exporter.loop,
         input_queue=translator_to_exporter_queue,
@@ -346,6 +363,16 @@ def cli():
                         type=str,
                         default=None,
                         help='(Deprecated) Use --transcription_filters instead.')
+    parser.add_argument(
+        '--math_series',
+        type=str,
+        default='chromatic',
+        choices=['chromatic', 'infcat', 'none'],
+        help='Math specialization: auto-fill ASR initial prompt from this IWoAT series glossary (set none to disable). Only used when --transcription_initial_prompt is not given.')
+    parser.add_argument(
+        '--math_no_rules',
+        action='store_true',
+        help='Disable the deterministic math mishearing correction layer (rules from 25 manually repaired lectures).')
     parser.add_argument(
         '--transcription_initial_prompt',
         type=str,

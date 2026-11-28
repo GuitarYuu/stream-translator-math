@@ -1,0 +1,94 @@
+D:\stream-translator-math\stream_translator_gpt\main.py:251: SyntaxWarning: invalid escape sequence '\{'
+  'Stream format code, this parameter will be passed directly to yt-dlp. You can get the list of available format codes by \"yt-dlp \{url\} -F\"'
+[32m[INFO][0m Version: dev
+[32m[INFO][0m [数学特化] 已注入 chromatic 系列 ASR 热词提示词（1251 字符）
+[32m[INFO][0m Using glm-4.5-flash API as translation engine.
+[32m[INFO][0m Loading Faster-Whisper model: D:/math-lecture-interpreter/models/turbo
+[32m[INFO][0m Initialization complete, starting up...
+[32m[INFO][0m Opening local file: D:/math-lecture-interpreter/media/clip.wav
+[32m[INFO][0m [数学特化] 确定性误听修正层已启用（规则库 math_assets/known_confusions.json）
+So what is the general homology theory? So general homology theory is the assignment of functors.
+from a category of CW complexes to a category of graded abelian groups. In this assignment, you need...
+[1m那么一般同伦理论是什么呢？一般同伦理论是函子的赋值。[0m
+[1md'une catégorie de complexes CW vers une catégorie de groupes abéliens gradués. Dans ce devoir, vous devez...[0m
+so you need to satisfy a series of actions. For example, the homotopy actions
+[32m[INFO][0m [数学纠错] homotopy actions→homotopy axioms
+Suspension actions, Addictivity actions, and Exactness actions. For the first three actions,
+[32m[INFO][0m [数学纠错] suspension actions→suspension axioms, exactness actions→exactness axioms
+These three actions will also hold in our assignment, like for example, homotopy actions hold this is because
+[32m[INFO][0m [数学纠错] homotopy actions→homotopy axioms
+the MU-star, the general homology MU-star on X satisfy the homotopy actions.
+[32m[INFO][0m [数学纠错] homotopy actions→homotopy axioms
+and these suspension actions and AFI actions also satisfy.
+[32m[INFO][0m [数学纠错] suspension actions→suspension axioms
+However, the problem happens in the first condition about the exactness.
+So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+and tensor products over MU-star. The problem is that this sequence might not be exact.
+So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+from MU-star module.
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+through the category of the billion groups from M-module to M-tensors,
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+Mu star, R star. And the exactness of this function is just a means like
+Error code: 429 - {'error': {'code': '1302', 'message': '您的账户已达到速率限制，请您控制请求频率'}}
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+[1m您需要满足一系列操作。例如，同伦公理。[0m
+Translation failed: These three actions will also hold in our assignment, like for example, homotopy axioms hold this is because
+Translation failed: the MU-star, the general homology MU-star on X satisfy the homotopy axioms.
+Translation failed: and these suspension axioms and AFI actions also satisfy.
+Translation failed: However, the problem happens in the first condition about the exactness.
+Translation failed: So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+Translation failed: in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+Translation failed: and tensor products over MU-star. The problem is that this sequence might not be exact.
+Translation failed: So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+[1m公理的挂起、加法作用和精确性公理。对于前三个作用，[0m
+[1m来自MU-star模块。[0m
+If R star, if a flat module over MU star, over MU star.
+[1mthrough the category of the billion groups from M-module to M-tensors,[0m
+Then it is exact, then the homology theory, we constructed, the assignment, the assignment would construct.
+[1mMu star, R star. And the exactness of this function is just a means like[0m
+[1m现在，这个函数就是精确性，就是精确的。我们就这样说，只是为了说，如果R，[0m
+[1m如果R星，如果是一个平坦模MU星，在MU星上。[0m
+[1mThen it is exact, then the homology theory we constructed, the assignment would construct.[0m
+Конstructor, is surely a homo-logic simple. But it seems like this condition is too restrictive. Its
+This is because MU-star, home to be groups of MU,
+This is a polynomial ring with c-coefficient and infinite generators.
+and actually the flat module over this polynomial ring is pretty real.
+[1mConstructor, is surely a homo-logic simple. But it seems like this condition is too restrictive. Its[0m
+[1m这是因为MU星是MU群体的家园，[0m
+The best modules of MU-star are pretty rare.
+[32m[INFO][0m [数学纠错] best module→flat module
+So this is a two-restricted condition.
+[1m这是一个具有c系数和无限生成子的多项式环。[0m
+[1mи на самом деле плоский модуль над этим кольцом полиномов довольно реален.[0m
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+This is true. This is because the Amu star algebra, the Amu star x,
+So the general homology of the W complex X is not just a mu star module.
+[1mПлоские модули MU-star встречаются довольно редко.[0m
+[1m这是一个双限制条件。[0m
+This is enjoys a rich structure.
+it is actually a co-module over MU-star MU, so we record
+Exception in thread Thread-5 (wrapper):
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\stream-translator-math\stream_translator_gpt\common.py", line 48, in wrapper
+    func(*args, **kwargs)
+  File "D:\stream-translator-math\stream_translator_gpt\math_layer.py", line 48, in loop
+    if task.transcript:
+       ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'transcript'
+[1mCan we find a better way to describe flatness in different environments, not just with a mu-star emoji?[0m
+[1m数学资源/翻译提示数学.txt：这是真的。这是因为阿姆星代数，阿姆星 x，[0m
+[1mТаким образом, общая гомология комплекса W X не просто модуль над mu star.[0m
+[1mThis possesses a rich structure.[0m
+[1m它实际上是MU星上的MU余模，所以我们记录[0m
+[32m[INFO][0m All processing completed, program exits.

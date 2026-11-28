@@ -1,0 +1,58 @@
+So what is the general homology theory? So general homology theory is the assignment of functors.
+
+from a category of CW complexes to a category of graded abelian groups. In this assignment, you need...
+
+Henn, Kitchckså,健
+
+suspension axioms, Addictivity actions, and exactness axioms. For the first three actions,
+
+These three actions will also hold in our assignment, like for example, homotopy axioms hold this is because
+
+the MU-star, the general homology MU-star on X satisfy the homotopy axioms.
+
+and these suspension axioms and AFI actions also satisfy.
+
+However, the problem happens in the first condition about the exactness.
+
+So what does the mean of the exactness? The exactness means if you have a cofiber sequence, X maps to Y maps to Z,
+
+in C-W complexes. Then it will induce a sequence from MU star X, tensor R star, maps to MU star Y, tensor R star, and maps to MU star Z.
+
+and tensor products over MU-star. The problem is that this sequence might not be exact.
+
+So you know, so how to understand the exactness here. So this is just if you consider the exactness.
+
+from MU-star module.
+
+through the category of the billion groups from M-module to M-tensors,
+
+Mu star, R star. And the exactness of this function is just a means like
+
+Now, this function is the exactness, is the exact. Let's just say, just to say, if R,
+
+If R star, if a flat module over MU star, over MU star, over MU star.
+
+Then it is exact, then the homology theory, we constructed, the assignment, the assignment would construct.
+
+Constructor is a truly homo situación but it seems like but this condition is too restrictive.
+
+This is because MU-star, home to be groups of MU,
+
+This is a polynomial ring with c-coefficient and infinite generators.
+
+and actually the flat module over this polynomial ring is pretty real.
+
+The flat modules of MU-star are pretty rare.
+
+So this is a two-restricted condition.
+
+Can we find a better way to describe the flatness, for example, in different environments to talk about flatness, not just a mu-star emoji?
+
+This is true. This is because the Amu star algebra, the Amu star x,
+
+So the general homology of the W complex X is not just a mu star module.
+
+This is enjoys a rich structure.
+
+it is actually a co-module over MU-star MU, so we record
+

@@ -230,6 +230,10 @@ class GPTTranslator(LLMTranslator):
             if self.service_tier is not None:
                 kwargs["service_tier"] = self.service_tier
 
+            client_base = str(getattr(client, "base_url", ""))
+            if "bigmodel" in client_base:
+                kwargs["extra_body"] = {"thinking": {"type": "disabled"}}
+
             completion = client.chat.completions.create(**kwargs)
 
             translation_task.translation = completion.choices[0].message.content
